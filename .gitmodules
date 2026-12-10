@@ -34,3 +34,6 @@
 [submodule "tots-notification"]
 	path = tots-notification
 	url = https://github.com/Tots-Agency/tots-notification-lib-angular.git
+[submodule "tots-filter-box"]
+	path = tots-filter-box
+	url = https://github.com/matiascamiletti/tots-filter-box-lib-angular.git
